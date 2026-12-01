@@ -14,7 +14,7 @@
 set -euo pipefail
 
 KIT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
-MARCA="# gerado por memoria-projetos/instalar.sh"
+MARCA="# gerado por arckhe-memoria-projetos/instalar.sh"
 UNID="${XDG_CONFIG_HOME:-$HOME/.config}/systemd/user"
 BIN="$HOME/.local/bin"
 PY="$(command -v python3 || echo /usr/bin/python3)"

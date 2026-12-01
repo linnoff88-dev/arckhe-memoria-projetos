@@ -1,8 +1,8 @@
 ï»¿# memoria-projetos ê¢â¬â ache qualquer projeto e pergunte o que jêÂ¡ foi decidido
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -199,6 +199,6 @@ MIT ê¢â¬â veja [LICENSE](LICENSE). êÂ© 2026 ARCKHÉ.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
