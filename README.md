@@ -1,6 +1,6 @@
 # memoria-projetos — ache qualquer projeto e pergunte o que já foi decidido
 
-[![Memória de Projetos](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-memoria-projetos/guia/)
+[![Memória de Projetos](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-memoria-projetos/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
